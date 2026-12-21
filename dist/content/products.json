@@ -40,5 +40,34 @@
     "checkoutUrl": "",
     "featured": false,
     "imageNote": "AI-retouched photograph. Contact us for the original photo or additional views."
+  },
+  {
+    "slug": "navajo-tkw-sterling-silver-red-coral-watch-cuff",
+    "name": "Native American Navajo Sterling Silver Watch Band Cuff with Red Coral",
+    "category": "jewelry",
+    "image": "assets/tkw-red-coral-watch-cuff-1.jpg",
+    "additionalImages": [
+      "assets/tkw-red-coral-watch-cuff-2.jpg",
+      "assets/tkw-red-coral-watch-cuff-3.jpg",
+      "assets/tkw-red-coral-watch-cuff-4.jpg"
+    ],
+    "alt": "Vintage Navajo TKW sterling silver watch band cuff with red coral",
+    "description": "A fine example of vintage Navajo craftsmanship, featuring beautifully matched, high-quality Mediterranean red coral set in a sterling silver watch band cuff. Stamped TKW and Sterling. The cuff weighs 54 grams and measures approximately 5 1/2 inches with a 1 1/4-inch opening.",
+    "price": 500,
+    "status": "available",
+    "details": {
+      "Artisan / stamp": "TKW",
+      "Metal": "Sterling silver",
+      "Stones": "Mediterranean red coral",
+      "Weight": "54 grams",
+      "Size": "Approx. 5 1/2 inches",
+      "Opening": "1 1/4 inches",
+      "Condition": "Pre-owned",
+      "Provenance": "Ownership history not available",
+      "Offers": "Offers considered"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageNote": "Backgrounds have been AI-retouched. Contact us for the original photographs or additional views."
   }
 ]
