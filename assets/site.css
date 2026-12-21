@@ -27,3 +27,12 @@
 /* Preserve the full composition of centered product photography. */
 .photo.real.photo-contain{object-fit:contain;background:#000}
 .detail .photo.real.photo-contain{aspect-ratio:1/1;height:auto;max-height:none}
+
+/* Signed story on the homepage */
+.hero-story-copy h1{font-size:clamp(40px,5vw,66px);line-height:1.05}
+.hero-story-copy .story-prose{max-width:520px;margin:24px 0 28px;font-size:15px;line-height:1.7;color:#d6ddd3}
+.hero-story-copy .story-prose p{margin:0 0 15px}
+.hero-story-copy .story-prose .story-signature{margin-top:26px;font-size:14px;color:#eae9e2}
+.hero-story-copy .story-signature strong{color:#c8b785}
+.collection-lede{max-width:620px;margin:14px 0 0;color:var(--muted)}
+@media(max-width:800px){.hero-story-copy h1{font-size:clamp(38px,8vw,52px)}.hero-story-copy .story-prose{font-size:15px}}
