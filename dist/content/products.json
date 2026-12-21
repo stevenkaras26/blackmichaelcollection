@@ -69,5 +69,34 @@
     "checkoutUrl": "",
     "featured": false,
     "imageNote": "Backgrounds have been AI-retouched. Contact us for the original photographs or additional views."
+  },
+  {
+    "slug": "natural-sapphire-diamond-pendant-14k-gold",
+    "name": "Natural Sapphire & Diamond Pendant in 14K Gold",
+    "category": "jewelry",
+    "image": "assets/sapphire-diamond-pendant-1.webp",
+    "additionalImages": [
+      "assets/sapphire-diamond-pendant-2.webp",
+      "assets/sapphire-diamond-pendant-3.webp",
+      "assets/sapphire-diamond-pendant-4.webp"
+    ],
+    "alt": "Square blue sapphire and diamond halo pendant in 14K yellow gold on a black background",
+    "description": "An elegant 14K yellow gold pendant featuring an approximately 1-carat natural blue-purple sapphire with beautiful luster, surrounded by natural diamonds in a double-halo setting. The pendant is paired with a rope chain. The necklace weighs 3.3 grams in total, including the chain.",
+    "price": 850,
+    "status": "available",
+    "details": {
+      "Center stone": "Natural blue-purple sapphire, approximately 1 ct",
+      "Accent stones": "Natural diamonds",
+      "Metal": "14K yellow gold",
+      "Setting": "Square double halo",
+      "Chain": "Rope chain included",
+      "Total weight": "3.3 grams (including chain)",
+      "Condition": "New without tags",
+      "Offers": "Offers considered"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been AI-retouched and images recentered. Contact us for the original photographs or additional views."
   }
 ]

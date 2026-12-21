@@ -23,3 +23,7 @@
 }
 
 .photo.missing{background:#e4e5dc;display:grid;place-items:center;color:#566359;text-align:center;min-height:150px}
+
+/* Preserve the full composition of centered product photography. */
+.photo.real.photo-contain{object-fit:contain;background:#000}
+.detail .photo.real.photo-contain{aspect-ratio:1/1;height:auto;max-height:none}

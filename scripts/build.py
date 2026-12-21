@@ -52,6 +52,7 @@ PAGES=[]
 MARK='<svg viewBox="0 0 48 64" fill="none" aria-hidden="true"><path d="M14 3h20l11 15v28L34 61H14L3 46V18Z M14 3l5 15h10l5-15M3 18h42M3 46h42M14 61l5-15h10l5 15M19 18v28M29 18v28M3 18l16 28M45 18 29 46M3 46l16-28M45 46 29 18" stroke="currentColor" stroke-width="1.2"/></svg>'
 def brand(): return f'<a class="brand" href="index.html" aria-label="Black Michael Collection home">{MARK}<span class="brand-text">BLACK MICHAEL<small>COLLECTION</small></span></a>'
 def photo(p,cls=''):
+ if p.get('imageFit')=='contain': cls=(cls+' photo-contain').strip()
  if p.get('slug') and not p.get('image') and not p.get('photo'): return '<div class="photo missing '+E(cls)+'" role="img" aria-label="Photo not available">Photo not available</div>'
  if not p.get('image') and S.get('editorialImages',{}).get(p.get('photo')): p={**p,'image':S['editorialImages'][p['photo']]}
  if p.get('image'): return f'<img class="photo real {cls}" src="{E(p["image"])}" alt="{E(p.get("alt",p["name"]))}" loading="lazy" width="600" height="800">'
@@ -96,7 +97,8 @@ for p in PRODUCTS:
   cta=link(p['checkoutUrl'],'Buy securely')+f'<p class="status">Checkout is handled by our payment provider. Confirm delivery and purchase terms before paying.</p>'
  if p['status']=='sold': cta='<p class="note">This piece has sold.</p>'+link('contact.html','Ask about similar pieces')
  table=''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k,v in p.get('details',{}).items())
- gallery=''.join(f'<img class="photo real" src="{E(image)}" alt="{E(p["name"])} alternate view" loading="lazy" width="600" height="800">' for image in p.get('additionalImages',[]))
+ gallery_fit=' photo-contain' if p.get('imageFit')=='contain' else ''
+ gallery=''.join(f'<img class="photo real{gallery_fit}" src="{E(image)}" alt="{E(p["name"])} alternate view" loading="lazy" width="600" height="800">' for image in p.get('additionalImages',[]))
  body=f'<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="shop.html">Collection</a> / <a href="{p["category"]}.html">{CATS[p["category"]]}</a> / {E(p["name"])}</nav><div class="detail"><div>{photo(p)}{gallery}<p class="status">{"Reference image from the supplied Instagram screenshot. Original photography will replace this preview." if ispreview else E(p.get("imageNote","Contact us for additional views or details."))}</p></div><div><p class="eyebrow">{CATS[p["category"]]}</p><h1>{E(p["name"])}</h1><p class="description">{E(p["description"])}</p><p>{"Collection preview" if ispreview else (f"${p["price"]:,.2f} USD" if p.get("price") else "Price on request")}</p>{note() if ispreview else ""}<table class="details"><caption class="eyebrow" style="text-align:left">Piece details</caption>{table}</table>{cta}<p class="status"><a href="policies.html">Shipping & purchase information</a></p></div></div></div>'
  schema={'@type':'WebPage','name':p['name']}
  if not ispreview:
