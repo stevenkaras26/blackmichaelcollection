@@ -61,7 +61,7 @@ def pic(which):return photo({'photo':which})
 def link(href,label,style='button'):return f'<a class="{style}" href="{E(href)}">{label} <span aria-hidden="true">↗</span></a>'
 def intro(kicker,title,desc):return f'<div class="intro"><p class="eyebrow">{kicker}</p><h1>{title}</h1><p>{desc}</p></div>'
 def note():return '<p class="note">Collection preview · Images are drawn from our supplied Instagram reference. These are examples of the collection, not confirmed live listings. Ask us about current availability.</p>' if PREVIEW else ''
-SHIPPING_LABEL = '<p class="status">Shipping: $15.00 USD</p>'
+SHIPPING_LABEL = '<p class="status">Free shipping</p>'
 def card(p,i=0):
  amount=f'${p["price"]:,.2f} USD' if p.get('price') else 'Details on request'
  status={'preview':'Collection preview','sold':'Sold','available':'Available'}[p['status']]
