@@ -21,3 +21,5 @@
   object-position: center;
   background: #000;
 }
+
+.photo.missing{background:#e4e5dc;display:grid;place-items:center;color:#566359;text-align:center;min-height:150px}

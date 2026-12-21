@@ -19,5 +19,26 @@
     },
     "checkoutUrl": "",
     "featured": true
+  },
+  {
+    "slug": "vintage-native-sterling-silver-cuff-turquoise-red-coral",
+    "name": "Vintage Native Sterling Silver Cuff Bracelet with Turquoise & Red Coral",
+    "category": "jewelry",
+    "image": "assets/angela-turquoise-red-coral-cuff.jpg",
+    "additionalImages": [],
+    "alt": "Vintage sterling silver cuff bracelet with turquoise and red coral on a black background",
+    "description": "A vintage Native American sterling silver cuff bracelet featuring vibrant turquoise and red coral, framed by decorative silverwork. Weighs 22 grams, measures 5 1/2 inches, and is stamped “ANGELA” and “Sterling.”",
+    "price": 250,
+    "status": "available",
+    "details": {
+      "Weight": "22 grams",
+      "Size": "5 1/2\"",
+      "Stamp": "ANGELA",
+      "Metal": "Sterling silver",
+      "Stones": "Turquoise and red coral"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageNote": "AI-retouched photograph. Contact us for the original photo or additional views."
   }
 ]

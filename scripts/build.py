@@ -32,7 +32,7 @@ def validate():
    path=Path(p['image'])
    if path.is_absolute() or '..' in path.parts or not (R/path).is_file(): raise ValueError('Product image must be a real relative file in assets/')
    if not str(path).startswith('assets/'): raise ValueError('Keep images in assets/')
-  elif p.get('photo') not in PHOTOS: raise ValueError('Unknown preview photo')
+  elif p.get('photo') and p.get('photo') not in PHOTOS: raise ValueError('Unknown preview photo')
   if not PREVIEW and p['status']!='preview':
    if not p.get('image'): raise ValueError('Live products need original product photos; replace screenshot previews.')
    if any('to be' in str(v).lower() for v in p.get('details',{}).values()): raise ValueError('Confirm product details before launch')
@@ -52,6 +52,7 @@ PAGES=[]
 MARK='<svg viewBox="0 0 48 64" fill="none" aria-hidden="true"><path d="M14 3h20l11 15v28L34 61H14L3 46V18Z M14 3l5 15h10l5-15M3 18h42M3 46h42M14 61l5-15h10l5 15M19 18v28M29 18v28M3 18l16 28M45 18 29 46M3 46l16-28M45 46 29 18" stroke="currentColor" stroke-width="1.2"/></svg>'
 def brand(): return f'<a class="brand" href="index.html" aria-label="Black Michael Collection home">{MARK}<span class="brand-text">BLACK MICHAEL<small>COLLECTION</small></span></a>'
 def photo(p,cls=''):
+ if p.get('slug') and not p.get('image') and not p.get('photo'): return '<div class="photo missing '+E(cls)+'" role="img" aria-label="Photo not available">Photo not available</div>'
  if not p.get('image') and S.get('editorialImages',{}).get(p.get('photo')): p={**p,'image':S['editorialImages'][p['photo']]}
  if p.get('image'): return f'<img class="photo real {cls}" src="{E(p["image"])}" alt="{E(p.get("alt",p["name"]))}" loading="lazy" width="600" height="800">'
  return f'<div class="photo {E(p.get("photo","blue"))} {cls}" role="img" aria-label="{E(p.get("alt","Collection reference photograph"))}"></div>'
@@ -96,7 +97,7 @@ for p in PRODUCTS:
  if p['status']=='sold': cta='<p class="note">This piece has sold.</p>'+link('contact.html','Ask about similar pieces')
  table=''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k,v in p.get('details',{}).items())
  gallery=''.join(f'<img class="photo real" src="{E(image)}" alt="{E(p["name"])} alternate view" loading="lazy" width="600" height="800">' for image in p.get('additionalImages',[]))
- body=f'<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="shop.html">Collection</a> / <a href="{p["category"]}.html">{CATS[p["category"]]}</a> / {E(p["name"])}</nav><div class="detail"><div>{photo(p)}{gallery}<p class="status">{"Reference image from the supplied Instagram screenshot. Original photography will replace this preview." if ispreview else "Contact us for additional views or details."}</p></div><div><p class="eyebrow">{CATS[p["category"]]}</p><h1>{E(p["name"])}</h1><p class="description">{E(p["description"])}</p><p>{"Collection preview" if ispreview else (f"${p["price"]:,.2f} USD" if p.get("price") else "Price on request")}</p>{note() if ispreview else ""}<table class="details"><caption class="eyebrow" style="text-align:left">Piece details</caption>{table}</table>{cta}<p class="status"><a href="policies.html">Shipping & purchase information</a></p></div></div></div>'
+ body=f'<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="shop.html">Collection</a> / <a href="{p["category"]}.html">{CATS[p["category"]]}</a> / {E(p["name"])}</nav><div class="detail"><div>{photo(p)}{gallery}<p class="status">{"Reference image from the supplied Instagram screenshot. Original photography will replace this preview." if ispreview else E(p.get("imageNote","Contact us for additional views or details."))}</p></div><div><p class="eyebrow">{CATS[p["category"]]}</p><h1>{E(p["name"])}</h1><p class="description">{E(p["description"])}</p><p>{"Collection preview" if ispreview else (f"${p["price"]:,.2f} USD" if p.get("price") else "Price on request")}</p>{note() if ispreview else ""}<table class="details"><caption class="eyebrow" style="text-align:left">Piece details</caption>{table}</table>{cta}<p class="status"><a href="policies.html">Shipping & purchase information</a></p></div></div></div>'
  schema={'@type':'WebPage','name':p['name']}
  if not ispreview:
   schema={'@type':'Product','name':p['name'],'description':p['description'],'sku':p['slug'],'brand':{'@type':'Brand','name':S['name']},'image':BASE+'/'+p['image'] if BASE and p.get('image') else p.get('image','')}

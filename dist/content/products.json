@@ -3,22 +3,42 @@
     "slug": "turquoise-cuff-by-eunice-claw",
     "name": "Turquoise Cuff by Eunice Claw",
     "category": "jewelry",
-    "image": "assets/turquoise-cuff-front.jpg",
-    "additionalImages": [
-      "assets/turquoise-cuff-back.jpg"
-    ],
-    "alt": "Turquoise and silver cuff bracelet by Eunice Claw, front view",
-    "description": "A distinctive turquoise cuff by Eunice Claw, featuring vivid blue cabochons, decorative silver accents and a richly textured band. Contact us for details and current availability.",
-    "price": null,
-    "status": "preview",
+    "image": "",
+    "additionalImages": [],
+    "alt": "",
+    "description": "The Native American Thick Row Cuff Bracelet by Eunice Claw is a stunning piece of sterling silver jewelry with a natural stone creation. This vintage cuff bracelet features a Navajo tribal affiliation and is handmade in the United States. The elegant design and ethnic theme make it a perfect gift for a birthday or special occasion. Crafted with 925 metal purity, this unisex bracelet is a unique and meaningful addition to any jewelry collection. (55.4 grams)",
+    "price": 450,
+    "status": "available",
     "details": {
       "Artist / maker": "Eunice Claw",
-      "Stone": "Turquoise",
-      "Metal / fineness": "To be confirmed",
-      "Dimensions / fit": "To be confirmed",
-      "Condition": "To be confirmed"
+      "Stone": "Natural stone",
+      "Metal / fineness": "925 sterling silver",
+      "Style / affiliation": "Vintage Navajo cuff bracelet",
+      "Weight": "55.4 grams",
+      "Origin": "Handmade in the United States"
     },
     "checkoutUrl": "",
     "featured": true
+  },
+  {
+    "slug": "vintage-native-sterling-silver-cuff-turquoise-red-coral",
+    "name": "Vintage Native Sterling Silver Cuff Bracelet with Turquoise & Red Coral",
+    "category": "jewelry",
+    "image": "assets/angela-turquoise-red-coral-cuff.jpg",
+    "additionalImages": [],
+    "alt": "Vintage sterling silver cuff bracelet with turquoise and red coral on a black background",
+    "description": "A vintage Native American sterling silver cuff bracelet featuring vibrant turquoise and red coral, framed by decorative silverwork. Weighs 22 grams, measures 5 1/2 inches, and is stamped “ANGELA” and “Sterling.”",
+    "price": 250,
+    "status": "available",
+    "details": {
+      "Weight": "22 grams",
+      "Size": "5 1/2\"",
+      "Stamp": "ANGELA",
+      "Metal": "Sterling silver",
+      "Stones": "Turquoise and red coral"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageNote": "AI-retouched photograph. Contact us for the original photo or additional views."
   }
 ]
