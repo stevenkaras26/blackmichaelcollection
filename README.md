@@ -87,7 +87,7 @@ Implemented foundations:
 - Organization and article structured data; Product/Offer data only for confirmed, non-preview products; Event data only for events you actually supply.
 - Canonical URLs and an XML sitemap when you provide the domain.
 - A preview noindex setting to keep unfinished listings out of search results.
-- Small local scripts and system fonts; no third-party font or analytics requests.
+- Small local scripts and locally hosted Bodoni Moda and DM Sans fonts (SIL Open Font License); no third-party font or analytics requests.
 
 Before launch, set your final domain in siteUrl and turn preview off. Submit the generated sitemap in Google Search Console and Bing Webmaster Tools. Keep business naming and contact details consistent across your site and public profiles. Write useful articles that answer real customer questions, and link them to relevant categories and products. Build national reach around product-specific searches and actual event appearances rather than invented city pages.
 
