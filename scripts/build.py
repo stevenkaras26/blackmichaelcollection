@@ -61,7 +61,7 @@ def photo(p,cls=''):
 def pic(which):
  if which=='mineral-category':
   image=S.get('editorialImages',{}).get(which)
-  if image: return f'<img class="photo real photo-contain" src="{E(image)}" alt="Purple-tipped clear crystals on a display base" loading="lazy" width="1536" height="1404">'
+  if image: return f'<img class="photo real photo-contain" src="{E(image)}" alt="Purple-tipped clear crystals on a display base" loading="lazy" width="1536" height="1404" style="height:auto">'
   return photo({'photo':'purple'})
  return photo({'photo':which})
 def link(href,label,style='button'):return f'<a class="{style}" href="{E(href)}">{label} <span aria-hidden="true">↗</span></a>'
