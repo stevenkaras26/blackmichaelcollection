@@ -97,5 +97,266 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Backgrounds have been AI-retouched and images recentered. Contact us for the original photographs or additional views."
+  },
+  {
+    "slug": "azurite-sun-malbunka",
+    "name": "Azurite “Sun”",
+    "category": "minerals",
+    "image": "assets/minerals/001-azurite-sun-malbunka-1.webp",
+    "additionalImages": [
+      "assets/minerals/001-azurite-sun-malbunka-2.webp"
+    ],
+    "alt": "Azurite “Sun” specimen on a black background",
+    "description": "An exceptional azurite specimen featuring two prominent, deep royal-blue sun formations beautifully contrasted against a cream-colored matrix. The striking circular formations make this a particularly attractive display specimen.",
+    "price": 575,
+    "status": "available",
+    "details": {
+      "Locality": "Malbunka Copper Mine, Northern Territory, Australia",
+      "Dimensions": "10.5 × 6.0 × 7.2 cm (L × W × H)",
+      "Specimen no.": "001"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "scolecite-on-green-apophyllite",
+    "name": "Scolecite on Green Apophyllite",
+    "category": "minerals",
+    "image": "assets/minerals/002-scolecite-on-green-apophyllite-1.webp",
+    "additionalImages": [
+      "assets/minerals/002-scolecite-on-green-apophyllite-2.webp"
+    ],
+    "alt": "Scolecite on Green Apophyllite specimen on a black background",
+    "description": "An elegant arrangement of elongated, translucent white scolecite sprays rising from apple-green apophyllite crystals. The scolecite crystals are entirely free of damage.",
+    "price": 470,
+    "status": "available",
+    "details": {
+      "Locality": "Maharashtra, India",
+      "Dimensions": "8.5 × 11.1 cm (W × H)",
+      "Specimen no.": "002"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "purple-fluorite-on-candle-quartz",
+    "name": "Purple Fluorite on Candle Quartz",
+    "category": "minerals",
+    "image": "assets/minerals/003-purple-fluorite-on-candle-quartz-1.webp",
+    "additionalImages": [
+      "assets/minerals/003-purple-fluorite-on-candle-quartz-2.webp"
+    ],
+    "alt": "Purple Fluorite on Candle Quartz specimen on a black background",
+    "description": "Rich purple fluorite cubes rest on a contrasting white candle quartz formation. The candle-like appearance is produced by calcite growth coating the underlying quartz.",
+    "price": 1200,
+    "status": "available",
+    "details": {
+      "Locality": "Inner Mongolia, China",
+      "Dimensions": "10.4 × 5.8 × 6.0 cm (L × W × H)",
+      "Specimen no.": "003"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "fluorite-yaogangxian-mine",
+    "name": "Fluorite from the Yaogangxian (YGX) Mine",
+    "category": "minerals",
+    "image": "assets/minerals/004-fluorite-yaogangxian-mine-1.webp",
+    "additionalImages": [],
+    "alt": "Fluorite from the Yaogangxian (YGX) Mine specimen on a black background",
+    "description": "Intergrown, translucent icy-blue fluorite crystals with lavender-purple edge zoning and lustrous crystal faces sit on a textured matrix.",
+    "price": 520,
+    "status": "available",
+    "details": {
+      "Locality": "Yaogangxian (YGX) Mine, Yizhang County, Chenzhou, Hunan Province, China",
+      "Dimensions": "12.0 × 7.5 × 4.0 cm (L × W × H)",
+      "Specimen no.": "004"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "mango-quartz-cabiche-001",
+    "name": "Halloysite-Included Quartz (Mango Quartz)",
+    "category": "minerals",
+    "image": "assets/minerals/005-mango-quartz-cabiche-001-1.webp",
+    "additionalImages": [
+      "assets/minerals/005-mango-quartz-cabiche-001-2.webp"
+    ],
+    "alt": "Halloysite-Included Quartz (Mango Quartz) specimen on a black background",
+    "description": "A transparent quartz cluster with distinctive golden-yellow halloysite terminations and a prominent elongated central crystal surrounded by smaller quartz crystals.",
+    "price": 220,
+    "status": "available",
+    "details": {
+      "Locality": "Cabiche, Quípama Municipality, Boyacá Department, Colombia",
+      "Dimensions": "4.6 × 4.8 cm (W × H)",
+      "Specimen no.": "005"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "purple-fluorite-joe-larkins-quarry",
+    "name": "Purple Fluorite from Joe Larkin’s Quarry",
+    "category": "minerals",
+    "image": "assets/minerals/006-purple-fluorite-joe-larkins-quarry-1.webp",
+    "additionalImages": [
+      "assets/minerals/006-purple-fluorite-joe-larkins-quarry-2.webp"
+    ],
+    "alt": "Purple Fluorite from Joe Larkin’s Quarry specimen on a black background",
+    "description": "A translucent lavender fluorite crystal with deeper violet zoning, a broad cubic face and stepped growth along its edges, from this Irish locality.",
+    "price": 230,
+    "status": "available",
+    "details": {
+      "Locality": "Joe Larkin’s Quarry, Shannapheasteen, Costelloe (Connemara), County Galway, Ireland",
+      "Dimensions": "3.2 × 2.8 cm (W × H)",
+      "Specimen no.": "006"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "green-fluorite-xianghualing",
+    "name": "Green Fluorite from Xianghualing",
+    "category": "minerals",
+    "image": "assets/minerals/007-green-fluorite-xianghualing-1.webp",
+    "additionalImages": [
+      "assets/minerals/007-green-fluorite-xianghualing-2.webp",
+      "assets/minerals/007-green-fluorite-xianghualing-3.webp"
+    ],
+    "alt": "Green Fluorite from Xianghualing specimen on a black background",
+    "description": "An attractive cluster of translucent mint-green fluorite cubes with intergrown crystal faces and subtle internal zoning.",
+    "price": 685,
+    "status": "available",
+    "details": {
+      "Locality": "Xianghualing Mines, Linwu County, Chenzhou, Hunan Province, China",
+      "Dimensions": "9.2 × 7.5 × 6.5 cm (L × W × H)",
+      "Specimen no.": "007"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "aquamarine-with-mica-shigar-valley",
+    "name": "Aquamarine with Mica",
+    "category": "minerals",
+    "image": "assets/minerals/008-aquamarine-with-mica-shigar-valley-1.webp",
+    "additionalImages": [
+      "assets/minerals/008-aquamarine-with-mica-shigar-valley-2.webp"
+    ],
+    "alt": "Aquamarine with Mica specimen on a black background",
+    "description": "A substantial pale-blue aquamarine crystal accented by contrasting golden-brown mica plates. The translucent aquamarine and the layered mica form an attractive mineral association.",
+    "price": 799,
+    "status": "available",
+    "details": {
+      "Locality": "Shigar Valley, Shigar District, Gilgit-Baltistan, Pakistan",
+      "Dimensions": "5.3 × 7.2 cm (W × H)",
+      "Specimen no.": "008"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "brazilian-topaz-crystal-virgem-da-lapa",
+    "name": "Brazilian Topaz Crystal",
+    "category": "minerals",
+    "image": "assets/minerals/009-brazilian-topaz-crystal-virgem-da-lapa-1.webp",
+    "additionalImages": [
+      "assets/minerals/009-brazilian-topaz-crystal-virgem-da-lapa-2.webp"
+    ],
+    "alt": "Brazilian Topaz Crystal specimen on a black background",
+    "description": "A transparent champagne-yellow topaz crystal with vitreous luster, delicate longitudinal striations and visible internal features.",
+    "price": 355,
+    "status": "available",
+    "details": {
+      "Locality": "Virgem da Lapa, Minas Gerais, Brazil",
+      "Dimensions": "4.0 × 4.6 cm (W × H)",
+      "Specimen no.": "009"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "mango-quartz-cabiche-002",
+    "name": "Halloysite-Included Quartz (Mango Quartz)",
+    "category": "minerals",
+    "image": "assets/minerals/010-mango-quartz-cabiche-002-1.webp",
+    "additionalImages": [
+      "assets/minerals/010-mango-quartz-cabiche-002-2.webp"
+    ],
+    "alt": "Halloysite-Included Quartz (Mango Quartz) specimen on a black background",
+    "description": "An upright cluster of transparent quartz crystals with vivid golden-yellow halloysite terminations. The elongated crystals have striking contrast between their clear bodies and golden tips.",
+    "price": 289,
+    "status": "available",
+    "details": {
+      "Locality": "Cabiche, Quípama Municipality, Boyacá Department, Colombia",
+      "Dimensions": "3.0 × 6.5 cm (W × H)",
+      "Specimen no.": "010"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "selenite-on-dogtooth-calcite",
+    "name": "Selenite on Dogtooth Calcite",
+    "category": "minerals",
+    "image": "assets/minerals/011-selenite-on-dogtooth-calcite-1.webp",
+    "additionalImages": [
+      "assets/minerals/011-selenite-on-dogtooth-calcite-2.webp"
+    ],
+    "alt": "Selenite on Dogtooth Calcite specimen on a black background",
+    "description": "Lustrous, translucent selenite rests on a densely crystallized brown dogtooth calcite matrix, creating a striking contrast in color and crystal habit.",
+    "price": 400,
+    "status": "available",
+    "details": {
+      "Locality": "Lavrion Mining District, Attica, Greece",
+      "Dimensions": "11.0 × 6.5 × 5.0 cm (L × W × H)",
+      "Specimen no.": "011"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "green-fluorite-xianghualing-002",
+    "name": "Green Fluorite",
+    "category": "minerals",
+    "image": "assets/minerals/012-green-fluorite-xianghualing-002-1.webp",
+    "additionalImages": [],
+    "alt": "Green Fluorite specimen on a black background",
+    "description": "An appealing cluster of intergrown translucent green fluorite cubes, with well-defined geometric forms and a luminous green color.",
+    "price": 450,
+    "status": "available",
+    "details": {
+      "Locality": "Xianghualing Mines, Linwu County, Chenzhou, Hunan Province, China",
+      "Dimensions": "6.5 × 5.0 × 5.5 cm (L × W × H)",
+      "Specimen no.": "012"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
   }
 ]
