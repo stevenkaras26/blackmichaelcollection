@@ -16,5 +16,5 @@
     "mineral-category": "assets/mineral-specimens-category.webp"
   },
   "shippingFormEndpoint": "https://formspree.io/f/mpprorwe",
-  "shippingCheckoutEnabled": false
+  "shippingCheckoutEnabled": true
 }
