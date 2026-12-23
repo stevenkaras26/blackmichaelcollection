@@ -368,5 +368,28 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Backgrounds have been retouched and photographs centered. Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "polychrome-quartz-cluster-with-calcite",
+    "name": "Polychrome Quartz Cluster with Calcite",
+    "category": "minerals",
+    "image": "assets/minerals/013-polychrome-quartz-cluster-with-calcite-1.webp",
+    "additionalImages": [
+      "assets/minerals/013-polychrome-quartz-cluster-with-calcite-2.webp"
+    ],
+    "alt": "Polychrome quartz cluster with smoky gray, lavender and golden-yellow hues and white calcite on a black background",
+    "description": "A striking large-cabinet specimen featuring intergrown quartz crystals with a captivating range of smoky gray, soft amethyst-purple and golden-yellow hues. Cream-white calcite crystals adorn portions of the quartz, adding a delicate crystalline texture that contrasts beautifully with the larger, translucent crystal faces. The substantial crystal forms and subtle variation in color make this an attractive display specimen from Spain’s Sierra Minera mining district.",
+    "price": 250,
+    "status": "available",
+    "details": {
+      "Locality": "Sierra Minera de Cartagena–La Unión, Murcia, Spain",
+      "Dimensions": "13.0 × 7.5 cm (L × H)",
+      "Size": "Large Cabinet",
+      "Specimen no.": "013"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
