@@ -109,3 +109,16 @@ a.textlink:hover{text-decoration:none;border-bottom-width:2px;margin-bottom:-1px
   .section-head .textlink{margin-top:0}
   .details{font-size:13px}
 }
+
+/* Mineral specimen size navigation and grouped inventory */
+.mineral-size-tabs{gap:10px;margin:0 0 30px}
+.mineral-size-tabs a{border:1px solid var(--line);padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.mineral-size-tabs a[aria-current=page]{background:var(--dark);color:var(--paper);border-color:var(--dark)}
+.mineral-size-group{padding:0 0 52px}
+.mineral-size-group .section-head{margin-bottom:22px;align-items:baseline}
+.mineral-size-group .section-head h2{font-size:clamp(28px,3.2vw,42px)}
+.mineral-size-group .section-head .status{margin:0}
+.mineral-size-grid{padding-bottom:65px}
+.mineral-size-empty{color:var(--muted);padding:22px 0 60px;margin:0}
+.mineral-size-group .mineral-size-empty{padding:0}
+@media(max-width:720px){.mineral-size-tabs{gap:8px}.mineral-size-tabs a{flex:1 1 calc(50% - 8px);text-align:center;padding:10px 12px}.mineral-size-group{padding-bottom:40px}}

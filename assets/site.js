@@ -8,14 +8,15 @@ if (search) {
  const sort = document.querySelector('#sort');
  const update = () => {
   const query = search.value.trim().toLowerCase(); let count = 0;
-  cards.forEach(card => {const match = card.dataset.name.includes(query) && (!category.value || card.dataset.category === category.value); card.hidden = !match; if (match) count++;});
+  cards.forEach(card => {const match = card.dataset.name.includes(query) && (!category?.value || card.dataset.category === category.value); card.hidden = !match; if (match) count++;});
   const ordered = [...cards].sort((a,b) => sort.value === 'name' ? a.dataset.name.localeCompare(b.dataset.name) : sort.value === 'price' ? Number(a.dataset.price)-Number(b.dataset.price) : Number(a.dataset.order)-Number(b.dataset.order));
   ordered.forEach(card => card.parentElement.appendChild(card));
+  document.querySelectorAll('[data-mineral-size-group]').forEach(group => {group.hidden = Boolean(query) && !group.querySelector('[data-product]:not([hidden])');});
   document.querySelector('#result-count').textContent = `${count} ${count === 1 ? 'piece' : 'pieces'}`;
   document.querySelector('#no-results').hidden = count > 0;
  };
- [search,category,sort].forEach(el => el.addEventListener('input',update));update();
- document.querySelector('#reset-search').addEventListener('click',() => {search.value='';category.value='';sort.value='featured';update();search.focus();});
+ [search,category,sort].filter(Boolean).forEach(el => el.addEventListener('input',update));update();
+ document.querySelector('#reset-search').addEventListener('click',() => {search.value='';if(category)category.value='';sort.value='featured';update();search.focus();});
 }
 const inquiry = document.querySelector('#inquiry');
 if (inquiry) {
