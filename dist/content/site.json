@@ -14,5 +14,6 @@
   },
   "editorialImages": {
     "mineral-category": "assets/mineral-specimens-category.webp"
-  }
+  },
+  "shippingFormEndpoint": ""
 }
