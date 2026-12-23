@@ -533,5 +533,28 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "purple-fluorite-on-matrix-navidad",
+    "name": "Purple Fluorite on Matrix",
+    "category": "minerals",
+    "image": "assets/minerals/020-purple-fluorite-on-matrix-navidad-1.webp",
+    "additionalImages": [
+      "assets/minerals/020-purple-fluorite-on-matrix-navidad-2.webp"
+    ],
+    "alt": "Rounded purple fluorite crystals on a pale cream crystalline matrix against a black background",
+    "description": "An attractive specimen from the Navidad Mine, featuring rounded purple fluorite crystals on a sparkling cream-colored matrix. The richly colored crystals and their finely textured surfaces create a beautiful contrast with the pale matrix.",
+    "price": 125,
+    "status": "available",
+    "details": {
+      "Locality": "Navidad Mine (Mina Navidad), Indé Municipality, Durango, Mexico",
+      "Dimensions": "6.2 × 4.2 × 4.0 cm (L × W × H)",
+      "Size": "Small Cabinet",
+      "Specimen no.": "020"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
