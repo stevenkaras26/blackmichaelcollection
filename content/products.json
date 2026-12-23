@@ -556,5 +556,28 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "green-octahedral-fluorite-xianghualing",
+    "name": "Green Octahedral Fluorite",
+    "category": "minerals",
+    "image": "assets/minerals/021-green-octahedral-fluorite-xianghualing-1.webp",
+    "additionalImages": [
+      "assets/minerals/021-green-octahedral-fluorite-xianghualing-2.webp"
+    ],
+    "alt": "Intergrown translucent mint-green octahedral fluorite crystals with frosted faces and pale matrix on a black background",
+    "description": "An attractive cluster of intergrown octahedral fluorite crystals displaying translucent mint-green hues and softly frosted crystal faces. The angular crystal forms and contrasting pale matrix create a beautifully textured medium-cabinet display specimen.",
+    "price": 200,
+    "status": "available",
+    "details": {
+      "Locality": "Xianghualing mining district, Hunan Province, China (probable locality)",
+      "Dimensions": "11.5 × 8.0 × 5.1 cm (L × W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "021"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
