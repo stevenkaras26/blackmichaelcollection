@@ -462,5 +462,29 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "amethyst-on-matrix-goboboseb",
+    "name": "Amethyst on Matrix",
+    "category": "minerals",
+    "image": "assets/minerals/017-amethyst-on-matrix-goboboseb-1.webp",
+    "additionalImages": [
+      "assets/minerals/017-amethyst-on-matrix-goboboseb-2.webp",
+      "assets/minerals/017-amethyst-on-matrix-goboboseb-3.webp"
+    ],
+    "alt": "Prominent glassy purple amethyst crystal on a textured pale matrix against a black background",
+    "description": "An elegant specimen from Namibia’s Goboboseb Mountains, featuring a prominent amethyst crystal perched on contrasting pale matrix. Its glassy faces reveal rich purple zoning and subtle smoky tones, creating a striking natural composition.",
+    "price": 320,
+    "status": "available",
+    "details": {
+      "Locality": "Goboboseb Mountains, Brandberg Area, Dâures Constituency, Erongo Region, Namibia",
+      "Dimensions": "5.0 × 9.7 cm (W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "017"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
