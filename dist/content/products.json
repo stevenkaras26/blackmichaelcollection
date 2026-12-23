@@ -378,7 +378,7 @@
       "assets/minerals/013-polychrome-quartz-cluster-with-calcite-2.webp"
     ],
     "alt": "Polychrome quartz cluster with smoky gray, lavender and golden-yellow hues and white calcite on a black background",
-    "description": "A striking large-cabinet specimen featuring intergrown quartz crystals with a captivating range of smoky gray, soft amethyst-purple and golden-yellow hues. Cream-white calcite crystals adorn portions of the quartz, adding a delicate crystalline texture that contrasts beautifully with the larger, translucent crystal faces. The substantial crystal forms and subtle variation in color make this an attractive display specimen from Spain’s Sierra Minera mining district.",
+    "description": "A striking medium-cabinet specimen featuring intergrown quartz crystals with a captivating range of smoky gray, soft amethyst-purple and golden-yellow hues. Cream-white calcite crystals adorn portions of the quartz, adding a delicate crystalline texture that contrasts beautifully with the larger, translucent crystal faces. The substantial crystal forms and subtle variation in color make this an attractive display specimen from Spain’s Sierra Minera mining district.",
     "price": 250,
     "status": "available",
     "details": {
@@ -402,7 +402,7 @@
       "assets/minerals/014-red-hematite-phantom-quartz-3.webp"
     ],
     "alt": "Glassy quartz crystal cluster with sharply defined red and orange hematite phantoms on a black background",
-    "description": "An exceptional cluster of hematite-included quartz from Nigeria, distinguished by its spectacular phantom zoning. Vivid shades of fiery red, burnt orange and deep rust form beautifully defined internal crystal silhouettes beneath the transparent, glassy quartz terminations. The rich coloration and vitreous luster create remarkable depth and contrast throughout the cluster, making this an impressive large-cabinet display specimen.",
+    "description": "An exceptional cluster of hematite-included quartz from Nigeria, distinguished by its spectacular phantom zoning. Vivid shades of fiery red, burnt orange and deep rust form beautifully defined internal crystal silhouettes beneath the transparent, glassy quartz terminations. The rich coloration and vitreous luster create remarkable depth and contrast throughout the cluster, making this an impressive medium-cabinet display specimen.",
     "price": 480,
     "status": "available",
     "details": {
@@ -433,6 +433,30 @@
       "Dimensions": "8.4 × 11.5 cm (W × H)",
       "Size": "Medium Cabinet",
       "Specimen no.": "015"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "yellow-green-fluorite-okorusu",
+    "name": "Yellow-Green Fluorite",
+    "category": "minerals",
+    "image": "assets/minerals/016-yellow-green-fluorite-okorusu-1.webp",
+    "additionalImages": [
+      "assets/minerals/016-yellow-green-fluorite-okorusu-2.webp",
+      "assets/minerals/016-yellow-green-fluorite-okorusu-3.webp"
+    ],
+    "alt": "Translucent golden-yellow and pale green cubic fluorite crystals on a black background",
+    "description": "An attractive cluster of intergrown cubic fluorite crystals from the Okorusu Mine, displaying rich golden-yellow coloration with soft green zones. The translucent crystals and contrasting hues give this specimen an appealing depth and distinctive character.",
+    "price": 265,
+    "status": "available",
+    "details": {
+      "Locality": "Okorusu Mine, Marburg Farm 1, Otjiwarongo Constituency, Otjozondjupa Region, Namibia",
+      "Dimensions": "9.7 × 8.4 × 5.2 cm (L × W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "016"
     },
     "checkoutUrl": "",
     "featured": false,
