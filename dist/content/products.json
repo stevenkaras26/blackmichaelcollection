@@ -255,10 +255,8 @@
     "slug": "aquamarine-with-mica-shigar-valley",
     "name": "Aquamarine with Mica",
     "category": "minerals",
-    "image": "assets/minerals/008-aquamarine-with-mica-shigar-valley-1.webp",
-    "additionalImages": [
-      "assets/minerals/008-aquamarine-with-mica-shigar-valley-2.webp"
-    ],
+    "image": "assets/minerals/008-aquamarine-with-mica-shigar-valley-2.webp",
+    "additionalImages": [],
     "alt": "Aquamarine with Mica specimen on a black background",
     "description": "A substantial pale-blue aquamarine crystal accented by contrasting golden-brown mica plates. The translucent aquamarine and the layered mica form an attractive mineral association.",
     "price": 799,
