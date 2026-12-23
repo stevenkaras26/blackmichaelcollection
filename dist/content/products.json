@@ -415,5 +415,28 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "smoky-quartz-petersen-mountain",
+    "name": "Smoky Quartz",
+    "category": "minerals",
+    "image": "assets/minerals/015-smoky-quartz-petersen-mountain-1.webp",
+    "additionalImages": [
+      "assets/minerals/015-smoky-quartz-petersen-mountain-2.webp"
+    ],
+    "alt": "Two prominent translucent smoky-brown quartz crystals on a black background",
+    "description": "An attractive cluster of translucent smoky quartz from Petersen Mountain, featuring two prominent crystals with rich smoky-brown coloration, well-defined terminations and finely striated faces. The contrasting crystal sizes create an elegant natural composition.",
+    "price": 285,
+    "status": "available",
+    "details": {
+      "Locality": "Petersen Mountain, Hallelujah Junction area, Washoe County, Nevada, USA",
+      "Dimensions": "8.4 × 11.5 cm (W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "015"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
