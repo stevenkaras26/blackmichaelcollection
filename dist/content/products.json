@@ -486,5 +486,29 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "fluorite-cluster-with-calcite-goboboseb",
+    "name": "Fluorite Cluster with Calcite",
+    "category": "minerals",
+    "image": "assets/minerals/018-fluorite-cluster-with-calcite-goboboseb-1.webp",
+    "additionalImages": [
+      "assets/minerals/018-fluorite-cluster-with-calcite-goboboseb-2.webp",
+      "assets/minerals/018-fluorite-cluster-with-calcite-goboboseb-3.webp"
+    ],
+    "alt": "Purple cubic fluorite crystals with contrasting white calcite and small golden-orange accents on a black background",
+    "description": "A striking cluster of deep purple fluorite cubes accented by contrasting white calcite and scattered golden-orange mineral accents. The combination of lustrous crystal faces, sparkling textures and subtle color variation makes this an appealing small-cabinet specimen from Namibia’s Goboboseb Mountains.",
+    "price": 190,
+    "status": "available",
+    "details": {
+      "Locality": "Goboboseb Mountains, Brandberg Area, Namibia",
+      "Dimensions": "5.8 × 6.5 cm (W × H)",
+      "Size": "Small Cabinet",
+      "Specimen no.": "018"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
   }
 ]
