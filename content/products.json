@@ -317,7 +317,7 @@
     "details": {
       "Locality": "Cabiche, Quípama Municipality, Boyacá Department, Colombia",
       "Dimensions": "3.0 × 6.5 cm (W × H)",
-      "Size": "Miniature",
+      "Size": "Small Cabinet",
       "Specimen no.": "010"
     },
     "checkoutUrl": "https://link.clover.com/urlshortener/f9mV5Z",
@@ -505,6 +505,29 @@
       "Dimensions": "5.8 × 6.5 cm (W × H)",
       "Size": "Small Cabinet",
       "Specimen no.": "018"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "yellow-calcite-on-matrix-with-pyrite-hunan",
+    "name": "Yellow Calcite on Matrix with Pyrite",
+    "category": "minerals",
+    "image": "assets/minerals/019-yellow-calcite-on-matrix-with-pyrite-hunan-1.webp",
+    "additionalImages": [
+      "assets/minerals/019-yellow-calcite-on-matrix-with-pyrite-hunan-2.webp"
+    ],
+    "alt": "Two prominent honey-yellow calcite crystals perched on textured matrix with brassy pyrite against a black background",
+    "description": "An attractive specimen from Hunan Province, featuring prominent translucent honey-yellow calcite crystals perched on textured matrix. Scattered brassy pyrite adds metallic sparkle, creating a beautiful contrast with the warm calcite tones.",
+    "price": 230,
+    "status": "available",
+    "details": {
+      "Locality": "Hunan Province, China",
+      "Dimensions": "13.0 × 9.9 × 5.1 cm (L × W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "019"
     },
     "checkoutUrl": "",
     "featured": false,
