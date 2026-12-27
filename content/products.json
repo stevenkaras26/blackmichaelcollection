@@ -579,5 +579,29 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Contact us for original photographs or additional views."
+  },
+  {
+    "slug": "amethyst-on-matrix-brandberg",
+    "name": "Amethyst on Matrix",
+    "category": "minerals",
+    "image": "assets/minerals/022-amethyst-on-matrix-brandberg-1.webp",
+    "additionalImages": [
+      "assets/minerals/022-amethyst-on-matrix-brandberg-2.webp",
+      "assets/minerals/022-amethyst-on-matrix-brandberg-3.webp"
+    ],
+    "alt": "Terminated purple and smoky amethyst crystal with smaller crystals and pale matrix",
+    "description": "A striking amethyst specimen featuring a prominent terminated crystal with rich violet zoning, smoky undertones and smaller accompanying crystals. The contrasting pale matrix enhances its natural form and display appeal.",
+    "price": 315,
+    "status": "available",
+    "details": {
+      "Locality": "Brandberg Area, Dâures Constituency, Erongo Region, Namibia",
+      "Dimensions": "6.1 × 10.6 cm (W × H)",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "022"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Contact us for additional views."
   }
 ]
