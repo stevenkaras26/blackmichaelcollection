@@ -713,5 +713,30 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Black-background photographs have been edited; a hand-held view is included for scale."
+  },
+  {
+    "slug": "prase-quartz-on-hematite-rose-matrix-serifos",
+    "name": "“Prase” Quartz on Hematite Rose Matrix",
+    "category": "minerals",
+    "image": "assets/minerals/027-prase-quartz-on-hematite-rose-matrix-serifos-1.webp",
+    "additionalImages": [
+      "assets/minerals/027-prase-quartz-on-hematite-rose-matrix-serifos-2.webp",
+      "assets/minerals/027-prase-quartz-on-hematite-rose-matrix-serifos-3.webp",
+      "assets/minerals/027-prase-quartz-on-hematite-rose-matrix-serifos-4.webp"
+    ],
+    "alt": "Large cluster of elongated green prase quartz crystals on a textured matrix of dark hematite roses",
+    "description": "I am honored to present this exceptionally large prase quartz cluster from Serifos, featuring imposing green quartz crystals rising from an extraordinary matrix of hematite roses. This rare and highly desirable mineral association is particularly appealing to discerning collectors. Although minor damage is present on several prominent crystal terminations, professional restoration could elevate this remarkable specimen to museum-grade display quality.",
+    "price": 6500,
+    "status": "available",
+    "details": {
+      "Locality": "Serifos Island, Milos Regional Unit, Cyclades, South Aegean Region, Greece",
+      "Dimensions": "19.0 × 13.5 × 9.2 cm (H × L × W)",
+      "Size": "Large Cabinet",
+      "Specimen no.": "027"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Black-background photographs have been edited; the original, unedited ruler photograph is included for scale and reference."
   }
 ]
