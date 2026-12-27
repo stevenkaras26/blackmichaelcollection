@@ -31,6 +31,7 @@ def validate():
   if p.get('checkoutUrl') and not url_ok(p['checkoutUrl']): raise ValueError('Checkout URLs must use HTTPS')
   if p.get('price') is not None and (isinstance(p['price'],bool) or not isinstance(p['price'],(int,float)) or p['price']<=0): raise ValueError('Prices must be positive numbers or null')
   if p.get('checkoutUrl') and p.get('price') is None: raise ValueError('Add a price before adding checkout')
+  if p.get('acceptsOffers') and (p.get('price') is not None or p.get('checkoutUrl')): raise ValueError('Offer-only listings cannot have a fixed price or checkout URL')
   if p.get('image'):
    path=Path(p['image'])
    if path.is_absolute() or '..' in path.parts or not (R/path).is_file(): raise ValueError('Product image must be a real relative file in assets/')
@@ -73,6 +74,7 @@ def note():return '<p class="note">Collection preview · Images are drawn from o
 SHIPPING_LABEL = '<p class="status">Free shipping</p>'
 def card(p,i=0):
  amount=f'${p["price"]:,.2f} USD' if p.get('price') else 'Details on request'
+ if p.get('acceptsOffers') and p['status']=='available': amount='Accepting offers'
  status={'preview':'Collection preview','sold':'Sold','available':'Available'}[p['status']]
  return f'<article class="card" data-product data-name="{E(p["name"].lower())}" data-category="{p["category"]}" data-price="{p.get("price") or 1e15}" data-order="{i}"><a class="image-link" href="product-{p["slug"]}.html">{photo(p)}<span class="arrow" aria-hidden="true">↗</span></a><div class="meta"><span>{CATS[p["category"]]}</span><span>{status}</span></div><h3><a href="product-{p["slug"]}.html">{E(p["name"])}</a></h3><p class="price">{amount if p["status"]!="preview" else "Explore the piece"}</p>{SHIPPING_LABEL}</article>'
 def jcard(p):return f'<article class="journal-card"><p class="eyebrow">{E(p["category"])}</p><h3><a href="journal-{p["slug"]}.html">{E(p["title"])}</a></h3><p>{E(p["description"])}</p>{link("journal-"+p["slug"]+".html","Read the story","textlink")}</article>'
@@ -82,7 +84,7 @@ def page(file,title,description,body,active='',schema=None,noindex=False,extra_h
  robots='noindex, nofollow' if PREVIEW or noindex else 'index, follow'
  mineral_page=file=='minerals.html' or file.startswith('minerals-')
  css_version='monochrome-20261222-mineral-sizes' if mineral_page else 'monochrome-20261222'
- js_version='?v=mineral-sizes' if mineral_page else ''
+ js_version='?v=mineral-sizes' if mineral_page else ('?v=offers' if file=='contact.html' else '')
  schema=schema or {'@type':'WebPage','name':title,'description':description}
  schema={'@context':'https://schema.org',**schema}
  structured=json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')
@@ -140,6 +142,7 @@ for category in ['',*CATS]:
 for p in PRODUCTS:
  ispreview=p['status']=='preview'; specimen_no=p.get('details',{}).get('Specimen no.'); inquiry='contact.html?piece='+quote(p['name'] + (f' (specimen #{specimen_no})' if specimen_no else ''))
  cta=link(inquiry,'Ask about this piece')
+ if p.get('acceptsOffers') and p['status']=='available': cta=link(inquiry+'&offer=1','Make an offer')
  if p['status']=='available' and p.get('checkoutUrl'):
   if SHIPPING_ENABLED:
    cta=link('shipping.html?piece='+quote(p['slug']),'Buy securely')+'<p class="status">Enter shipping information before continuing to Clover.</p>'
@@ -149,7 +152,7 @@ for p in PRODUCTS:
  table=''.join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k,v in p.get('details',{}).items())
  gallery_fit=' photo-contain' if p.get('imageFit')=='contain' else ''
  gallery=''.join(f'<img class="photo real{gallery_fit}" src="{E(image)}" alt="{E(p["name"])} alternate view" loading="lazy" width="600" height="800">' for image in p.get('additionalImages',[]))
- body=f'<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="shop.html">Collection</a> / <a href="{p["category"]}.html">{CATS[p["category"]]}</a> / {E(p["name"])}</nav><div class="detail"><div>{photo(p)}{gallery}<p class="status">{"Reference image from the supplied Instagram screenshot. Original photography will replace this preview." if ispreview else E(p.get("imageNote","Contact us for additional views or details."))}</p></div><div><p class="eyebrow">{CATS[p["category"]]}</p><h1>{E(p["name"])}</h1><p class="description">{E(p["description"])}</p><p>{"Collection preview" if ispreview else (f"${p["price"]:,.2f} USD" if p.get("price") else "Price on request")}</p>{SHIPPING_LABEL}{note() if ispreview else ""}<table class="details"><caption class="eyebrow" style="text-align:left">Piece details</caption>{table}</table>{cta}<p class="status"><a href="policies.html">Shipping & purchase information</a></p></div></div></div>'
+ body=f'<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="shop.html">Collection</a> / <a href="{p["category"]}.html">{CATS[p["category"]]}</a> / {E(p["name"])}</nav><div class="detail"><div>{photo(p)}{gallery}<p class="status">{"Reference image from the supplied Instagram screenshot. Original photography will replace this preview." if ispreview else E(p.get("imageNote","Contact us for additional views or details."))}</p></div><div><p class="eyebrow">{CATS[p["category"]]}</p><h1>{E(p["name"])}</h1><p class="description">{E(p["description"])}</p><p>{"Collection preview" if ispreview else (f"${p["price"]:,.2f} USD" if p.get("price") else ("Accepting offers through inquiry" if p.get("acceptsOffers") and p["status"]=="available" else "Price on request"))}</p>{SHIPPING_LABEL}{note() if ispreview else ""}<table class="details"><caption class="eyebrow" style="text-align:left">Piece details</caption>{table}</table>{cta}<p class="status"><a href="policies.html">Shipping & purchase information</a></p></div></div></div>'
  schema={'@type':'WebPage','name':p['name']}
  if not ispreview:
   schema={'@type':'Product','name':p['name'],'description':p['description'],'sku':p['slug'],'brand':{'@type':'Brand','name':S['name']},'image':BASE+'/'+p['image'] if BASE and p.get('image') else p.get('image','')}

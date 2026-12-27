@@ -630,5 +630,34 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Black-background photographs have been edited; an original close-up is included for reference."
+  },
+  {
+    "slug": "schorl-with-feldspar-and-hyalite-opal-erongo",
+    "name": "Schorl with Feldspar and Hyalite Opal",
+    "category": "minerals",
+    "image": "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-1.webp",
+    "additionalImages": [
+      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-2.webp",
+      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-3.webp",
+      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-4.webp",
+      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-5.webp"
+    ],
+    "alt": "Lustrous black schorl crystals with cream-colored feldspar and translucent yellow-green hyalite opal",
+    "description": "A striking association of lustrous, jet-black schorl crystals intergrown with cream-colored feldspar and glassy, translucent hyalite opal. The yellow-green hyalite displays daylight fluorescence, providing a remarkable contrast against the prominent black tourmaline crystals.",
+    "price": null,
+    "acceptsOffers": true,
+    "status": "available",
+    "details": {
+      "Locality": "Erongo Mountains, Erongo Region, Namibia (probable locality)",
+      "Dimensions": "7.0 × 6.3 × 5.7 cm (L × W × H)",
+      "Weight": "144 grams",
+      "Size": "Small Cabinet",
+      "Specimen no.": "024",
+      "Fluorescence": "Daylight fluorescence (hyalite opal)"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Black-background photographs have been edited; an original view is included for reference."
   }
 ]

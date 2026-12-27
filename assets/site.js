@@ -20,7 +20,8 @@ if (search) {
 }
 const inquiry = document.querySelector('#inquiry');
 if (inquiry) {
- const item = new URLSearchParams(location.search).get('piece'); if(item) document.querySelector('#message').value = `Hello, I’m interested in ${item}. Could you share its availability, price, details and additional photos?`;
+ const params = new URLSearchParams(location.search); const item = params.get('piece');
+ if(item) document.querySelector('#message').value = params.get('offer') === '1' ? `Hello, I’d like to make an offer on ${item}. My offer is: $` : `Hello, I’m interested in ${item}. Could you share its availability, price, details and additional photos?`;
  inquiry.addEventListener('submit', async event => {
   event.preventDefault();const data = new FormData(inquiry);
   const text = `Hello Black Michael Collection,\n\n${data.get('message')}\n\nName: ${data.get('name')}\nReply to: ${data.get('email')}`;
