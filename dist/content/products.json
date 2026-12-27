@@ -659,5 +659,31 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Black-background photographs have been edited; an original view is included for reference."
+  },
+  {
+    "slug": "prase-quartz-serifos",
+    "name": "Prase Quartz",
+    "category": "minerals",
+    "image": "assets/minerals/025-prase-quartz-serifos-1.webp",
+    "additionalImages": [
+      "assets/minerals/025-prase-quartz-serifos-2.webp",
+      "assets/minerals/025-prase-quartz-serifos-3.webp",
+      "assets/minerals/025-prase-quartz-serifos-4.webp"
+    ],
+    "alt": "Elongated pale green prase quartz crystal group from Serifos, Greece",
+    "description": "An elegant, elongated pale green prase quartz specimen, featuring a prominent tapered crystal surrounded by smaller parallel crystals near its base. Prase from Serifos is a scarce and highly collectible variety of quartz, prized for its distinctive green coloration and crystal habit. Cabinet-sized examples with such striking length are particularly desirable to collectors.",
+    "price": 700,
+    "status": "available",
+    "details": {
+      "Locality": "Serifos Island, Cyclades, Milos Regional Unit, South Aegean, Greece",
+      "Dimensions": "11.5 × 2.5 cm (H × W)",
+      "Weight": "57.8 grams",
+      "Size": "Medium Cabinet",
+      "Specimen no.": "025"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Black-background photographs have been edited; the original, unedited ruler photograph is included for scale and reference."
   }
 ]
