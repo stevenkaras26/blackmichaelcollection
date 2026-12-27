@@ -3,9 +3,9 @@
     "slug": "turquoise-cuff-by-eunice-claw",
     "name": "Turquoise Cuff by Eunice Claw",
     "category": "jewelry",
-    "image": "",
+    "image": "assets/eunice-claw-turquoise-cuff-front.webp",
     "additionalImages": [],
-    "alt": "",
+    "alt": "Straight-on view of a sterling silver cuff bracelet by Eunice Claw with five turquoise cabochons against a black background",
     "description": "The Native American Thick Row Cuff Bracelet by Eunice Claw is a stunning piece of sterling silver jewelry with a natural stone creation. This vintage cuff bracelet features a Navajo tribal affiliation and is handmade in the United States. The elegant design and ethnic theme make it a perfect gift for a birthday or special occasion. Crafted with 925 metal purity, this unisex bracelet is a unique and meaningful addition to any jewelry collection. (55.4 grams)",
     "price": 450,
     "status": "available",
@@ -18,7 +18,8 @@
       "Origin": "Handmade in the United States"
     },
     "checkoutUrl": "https://link.clover.com/urlshortener/VcSy9k",
-    "featured": true
+    "featured": true,
+    "imageFit": "contain"
   },
   {
     "slug": "vintage-native-sterling-silver-cuff-turquoise-red-coral",
