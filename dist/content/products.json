@@ -639,8 +639,7 @@
     "additionalImages": [
       "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-2.webp",
       "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-3.webp",
-      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-4.webp",
-      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-5.webp"
+      "assets/minerals/024-schorl-with-feldspar-and-hyalite-opal-erongo-4.webp"
     ],
     "alt": "Lustrous black schorl crystals with cream-colored feldspar and translucent yellow-green hyalite opal",
     "description": "A striking association of lustrous, jet-black schorl crystals intergrown with cream-colored feldspar and glassy, translucent hyalite opal. The yellow-green hyalite displays daylight fluorescence, providing a remarkable contrast against the prominent black tourmaline crystals.",
@@ -658,7 +657,7 @@
     "checkoutUrl": "",
     "featured": false,
     "imageFit": "contain",
-    "imageNote": "Black-background photographs have been edited; an original view is included for reference."
+    "imageNote": "Black-background photographs have been edited."
   },
   {
     "slug": "prase-quartz-serifos",
