@@ -14,7 +14,8 @@
   },
   "editorialImages": {
     "mineral-category": "assets/mineral-specimens-category.webp",
-    "jewelry-category": "assets/eunice-claw-turquoise-cuff-front.webp"
+    "jewelry-category": "assets/eunice-claw-turquoise-cuff-front.webp",
+    "gem-category": "assets/cut-gems-tsavorite-category.webp"
   },
   "shippingFormEndpoint": "https://formspree.io/f/mpprorwe",
   "shippingCheckoutEnabled": true
