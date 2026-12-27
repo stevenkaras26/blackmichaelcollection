@@ -13,7 +13,8 @@
     "privacy": ""
   },
   "editorialImages": {
-    "mineral-category": "assets/mineral-specimens-category.webp"
+    "mineral-category": "assets/mineral-specimens-category.webp",
+    "jewelry-category": "assets/eunice-claw-turquoise-cuff-front.webp"
   },
   "shippingFormEndpoint": "https://formspree.io/f/mpprorwe",
   "shippingCheckoutEnabled": true
