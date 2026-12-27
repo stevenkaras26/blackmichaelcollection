@@ -684,5 +684,34 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Black-background photographs have been edited; the original, unedited ruler photograph is included for scale and reference."
+  },
+  {
+    "slug": "black-tourmaline-with-encased-quartz-point",
+    "name": "Black Tourmaline with Encased Quartz Point",
+    "category": "minerals",
+    "image": "assets/minerals/026-black-tourmaline-with-encased-quartz-point-1.webp",
+    "additionalImages": [
+      "assets/minerals/026-black-tourmaline-with-encased-quartz-point-2.webp",
+      "assets/minerals/026-black-tourmaline-with-encased-quartz-point-3.webp",
+      "assets/minerals/026-black-tourmaline-with-encased-quartz-point-4.webp",
+      "assets/minerals/026-black-tourmaline-with-encased-quartz-point-5.webp"
+    ],
+    "alt": "Transparent tabular quartz point partially encased in a vertically striated black tourmaline crystal",
+    "description": "An uncommon and highly aesthetic combination featuring a transparent, tabular quartz crystal partially encased within the termination of a lustrous black tourmaline crystal. The distinctive intergrowth and striking contrast make this a particularly desirable collector's miniature.",
+    "price": null,
+    "acceptsOffers": true,
+    "offerLabel": "Make an offer",
+    "status": "available",
+    "details": {
+      "Locality": "Shigar Valley, Shigar District, Gilgit-Baltistan, Pakistan",
+      "Dimensions": "3.8 × 2.4 cm (H × W)",
+      "Weight": "34.4 grams",
+      "Size": "Miniature",
+      "Specimen no.": "026"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Black-background photographs have been edited; a hand-held view is included for scale."
   }
 ]

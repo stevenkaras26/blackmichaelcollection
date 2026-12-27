@@ -74,7 +74,7 @@ def note():return '<p class="note">Collection preview · Images are drawn from o
 SHIPPING_LABEL = '<p class="status">Free shipping</p>'
 def card(p,i=0):
  amount=f'${p["price"]:,.2f} USD' if p.get('price') else 'Details on request'
- if p.get('acceptsOffers') and p['status']=='available': amount='Accepting offers'
+ if p.get('acceptsOffers') and p['status']=='available': amount=E(p.get('offerLabel','Accepting offers'))
  status={'preview':'Collection preview','sold':'Sold','available':'Available'}[p['status']]
  return f'<article class="card" data-product data-name="{E(p["name"].lower())}" data-category="{p["category"]}" data-price="{p.get("price") or 1e15}" data-order="{i}"><a class="image-link" href="product-{p["slug"]}.html">{photo(p)}<span class="arrow" aria-hidden="true">↗</span></a><div class="meta"><span>{CATS[p["category"]]}</span><span>{status}</span></div><h3><a href="product-{p["slug"]}.html">{E(p["name"])}</a></h3><p class="price">{amount if p["status"]!="preview" else "Explore the piece"}</p>{SHIPPING_LABEL}</article>'
 def jcard(p):return f'<article class="journal-card"><p class="eyebrow">{E(p["category"])}</p><h3><a href="journal-{p["slug"]}.html">{E(p["title"])}</a></h3><p>{E(p["description"])}</p>{link("journal-"+p["slug"]+".html","Read the story","textlink")}</article>'
