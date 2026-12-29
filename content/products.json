@@ -739,5 +739,29 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Black-background photographs have been edited; the original, unedited ruler photograph is included for scale and reference."
+  },
+  {
+    "slug": "quartz-prase-and-amethyst-serifos",
+    "name": "Quartz (var. Prase & Amethyst)",
+    "category": "minerals",
+    "image": "assets/minerals/028-quartz-prase-and-amethyst-serifos-1.webp",
+    "additionalImages": [
+      "assets/minerals/028-quartz-prase-and-amethyst-serifos-2.webp",
+      "assets/minerals/028-quartz-prase-and-amethyst-serifos-3.webp"
+    ],
+    "alt": "Slender, tapered quartz crystal group from Serifos on a display base",
+    "description": "An elegant miniature featuring an elongated quartz crystal with smaller parallel growths. Prase quartz from Serifos is already a sought-after collector's material, and its uncommon association with amethyst makes this specimen especially desirable to collectors of this classic Greek locality. A distinctive example of two quartz varieties occurring together in a single specimen.",
+    "price": 310,
+    "status": "available",
+    "details": {
+      "Locality": "Serifos Island, Milos Regional Unit, Cyclades, South Aegean Region, Greece",
+      "Dimensions": "5.7 × 1.3 cm (H × W)",
+      "Weight": "8.6 grams",
+      "Size": "Miniature",
+      "Specimen no.": "028"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain"
   }
 ]
