@@ -786,5 +786,28 @@
     "checkoutUrl": "",
     "featured": false,
     "imageFit": "contain"
+  },
+  {
+    "slug": "tourmaline-with-fluorite-lollipop-pocket",
+    "name": "Tourmaline with Fluorite — “Lollipop Pocket”",
+    "category": "minerals",
+    "image": "assets/minerals/030-tourmaline-with-fluorite-lollipop-pocket-1.webp",
+    "additionalImages": [
+      "assets/minerals/030-tourmaline-with-fluorite-lollipop-pocket-2.webp",
+      "assets/minerals/030-tourmaline-with-fluorite-lollipop-pocket-3.webp"
+    ],
+    "alt": "Striated black tourmaline crowned by translucent green fluorite crystals with purple zoning",
+    "description": "An aesthetic miniature from the distinctive 2023 Lollipop Pocket discovery, featuring translucent green fluorite with purple color zoning perched atop lustrous black tourmaline (schorl). This celebrated find earned its name from the unusual arrangement of fluorite crystals crowning elongated tourmaline prisms.",
+    "price": 315,
+    "status": "available",
+    "details": {
+      "Locality": "Lollipop Pocket, Erongo Mountains, Karibib Constituency, Erongo Region, Namibia",
+      "Dimensions": "3.6 × 2.1 cm (H × W)",
+      "Size": "Miniature",
+      "Specimen no.": "030"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain"
   }
 ]
