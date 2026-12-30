@@ -763,5 +763,28 @@
     "checkoutUrl": "https://link.clover.com/urlshortener/B5ZzPY",
     "featured": false,
     "imageFit": "contain"
+  },
+  {
+    "slug": "green-beryl-nasarawa-eggon",
+    "name": "Green Beryl",
+    "category": "minerals",
+    "image": "assets/minerals/029-green-beryl-nasarawa-eggon-1.webp",
+    "additionalImages": [
+      "assets/minerals/029-green-beryl-nasarawa-eggon-2.webp"
+    ],
+    "alt": "Mint-green prismatic beryl crystal with parallel crystal growth on a display base",
+    "description": "An attractive miniature of mint-green beryl featuring an elongated prismatic crystal, fine vertical striations, and smaller parallel crystal growth. Translucent areas and a soft bluish-green hue give this Nigerian specimen an elegant appearance.",
+    "price": null,
+    "status": "available",
+    "details": {
+      "Locality": "Nasarawa Eggon, Nasarawa State, Nigeria (probable locality)",
+      "Dimensions": "4.6 × 1.3 cm (H × W)",
+      "Weight": "14.2 grams",
+      "Size": "Miniature",
+      "Specimen no.": "029"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain"
   }
 ]
