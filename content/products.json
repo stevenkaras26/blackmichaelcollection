@@ -810,5 +810,32 @@
     "checkoutUrl": "",
     "featured": false,
     "imageFit": "contain"
+  },
+  {
+    "slug": "songea-orange-sapphire-diamond-ring-14k-white-gold",
+    "name": "3.2 ct Songea Orange Sapphire & Diamond Ring – 14K White Gold",
+    "category": "jewelry",
+    "image": "assets/songea-orange-sapphire-diamond-ring.jpg",
+    "additionalImages": [],
+    "alt": "Four views of a vivid orange cushion-cut sapphire and diamond vintage 14K white gold ring on a black velvet stand",
+    "description": "A striking vintage ring featuring a 3.2-carat cushion-cut orange sapphire from Songea, Tanzania. The diffusion-treated sapphire displays a fiery orange hue, complemented by natural diamond accents in an ornate 14K white gold setting with engraved detailing and milgrain accents.",
+    "price": null,
+    "status": "available",
+    "details": {
+      "Center stone": "Songea orange sapphire",
+      "Sapphire weight": "3.2 carats",
+      "Cut": "Cushion",
+      "Treatment": "Diffusion-treated",
+      "Sapphire origin": "Songea, Tanzania",
+      "Accent stones": "Natural diamonds",
+      "Metal": "14K white gold",
+      "Ring size": "7 (US)",
+      "Setting": "Vintage, with engraved detailing and milgrain accents"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Four-view image from our Instagram post, which is labeled AI content.",
+    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhhevFVngzp/"
   }
 ]
