@@ -837,5 +837,31 @@
     "imageFit": "contain",
     "imageNote": "Four-view image from our Instagram post, which is labeled AI content.",
     "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhhevFVngzp/"
+  },
+  {
+    "slug": "natural-blue-sapphire-diamond-engagement-ring-14k-white-gold",
+    "name": "2.1 ct Natural Blue Sapphire & Diamond Engagement Ring – 14K White Gold",
+    "category": "jewelry",
+    "image": "assets/blue-sapphire-engagement-ring.jpg",
+    "additionalImages": [],
+    "alt": "Four views of a blue oval sapphire engagement ring with diamond accents in 14K white gold, on a black background",
+    "description": "An elegant engagement ring featuring a 2.1-carat natural blue sapphire from Sri Lanka, with standard heat treatment. Set in 14K white gold, the oval sapphire is complemented by an estimated 1.3 carats of natural diamonds. A timeless design with striking color and sparkling diamond accents.",
+    "price": 4200,
+    "status": "available",
+    "details": {
+      "Center stone": "Natural blue sapphire",
+      "Sapphire weight": "2.1 carats",
+      "Sapphire origin": "Sri Lanka",
+      "Treatment": "Standard heat treatment",
+      "Accent stones": "Natural diamonds, estimated 1.3 carats total",
+      "Metal": "14K white gold",
+      "Total ring weight": "3.3 grams",
+      "Ring size": "6.5 (US)"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "imageNote": "Four-view image from our Instagram post, which is labeled AI content.",
+    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhmiyZTlnDI/"
   }
 ]
