@@ -867,5 +867,33 @@
     "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhmiyZTlnDI/",
     "video": "assets/blue-sapphire-engagement-ring.mp4",
     "videoPoster": "assets/blue-sapphire-engagement-ring-video-poster.jpg"
+  },
+  {
+    "slug": "gia-certified-ethiopian-emerald-diamond-ring-18k-white-gold",
+    "name": "GIA-Certified Ethiopian Emerald & VVS Diamond Ring – 18K White Gold",
+    "category": "jewelry",
+    "image": "assets/ethiopian-emerald-diamond-ring-grid.webp",
+    "additionalImages": [
+      "assets/ethiopian-emerald-diamond-ring-closeup.webp"
+    ],
+    "alt": "Four views of an emerald-cut green emerald ring with a natural diamond halo and diamond-set shoulders",
+    "description": "A vivid green, GIA-certified Ethiopian emerald is the centerpiece of this elegant ring. Its emerald cut is framed by a sparkling halo of natural VVS diamonds, complemented by diamond-set shoulders in an 18K white gold setting.",
+    "price": 6500,
+    "status": "available",
+    "details": {
+      "Center stone": "Ethiopian emerald",
+      "Cut": "Emerald cut",
+      "Emerald origin": "Ethiopia",
+      "Certification": "GIA (emerald)",
+      "Accent stones": "Natural VVS diamonds",
+      "Metal": "18K white gold",
+      "Ring size": "6¾ (US)",
+      "Total ring weight": "5.1 grams"
+    },
+    "checkoutUrl": "",
+    "featured": false,
+    "imageFit": "contain",
+    "video": "assets/ethiopian-emerald-diamond-ring.mp4",
+    "videoPoster": "assets/ethiopian-emerald-diamond-ring-video-poster.jpg"
   }
 ]
