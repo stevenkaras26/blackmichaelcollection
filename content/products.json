@@ -836,7 +836,9 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Four-view image from our Instagram post, which is labeled AI content.",
-    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhhevFVngzp/"
+    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhhevFVngzp/",
+    "video": "assets/songea-orange-sapphire-diamond-ring.mp4",
+    "videoPoster": "assets/songea-orange-sapphire-diamond-ring-video-poster.jpg"
   },
   {
     "slug": "natural-blue-sapphire-diamond-engagement-ring-14k-white-gold",
