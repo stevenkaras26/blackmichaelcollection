@@ -862,6 +862,8 @@
     "featured": false,
     "imageFit": "contain",
     "imageNote": "Four-view image from our Instagram post, which is labeled AI content.",
-    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhmiyZTlnDI/"
+    "instagramUrl": "https://www.instagram.com/blackmichael_collection/p/DhmiyZTlnDI/",
+    "video": "assets/blue-sapphire-engagement-ring.mp4",
+    "videoPoster": "assets/blue-sapphire-engagement-ring-video-poster.jpg"
   }
 ]
